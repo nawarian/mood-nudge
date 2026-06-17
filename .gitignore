@@ -1,0 +1,13 @@
+# Secrets / runtime config
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SQLite data
+*.db
+*.sqlite
+*.sqlite3
